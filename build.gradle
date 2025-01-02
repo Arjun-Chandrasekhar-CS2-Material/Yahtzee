@@ -20,7 +20,7 @@ test {
 
 jar {
     manifest {
-        attributes 'Main-Class': 'CustomString.CustomStringMain'
+        attributes 'Main-Class': 'Yahtzee.YahtzeeGame'
     }
-    archiveFileName="CS2Lab-CustomString.jar"
+    archiveFileName="CS2Project-Yahtzee.jar"
 }
