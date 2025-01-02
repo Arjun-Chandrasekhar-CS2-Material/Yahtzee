@@ -26,7 +26,7 @@ public class Die
      */
     public int getValue()
     {
-    
+        return 0;
     }
 
     /*
